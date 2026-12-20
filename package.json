@@ -1,7 +1,7 @@
 {
   "name": "mainline",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
     "demo": "node scripts/run-demo.mjs",

@@ -11,7 +11,6 @@
 
 <p align="center">
   <a href="https://mainline-drab.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Try_Demo-blue?style=for-the-badge" alt="Try Demo" /></a>&nbsp;
-  <a href="LICENSE" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT License" /></a>&nbsp;
   <img src="https://img.shields.io/badge/Next.js-16-black" alt="Next.js 16" />&nbsp;
   <img src="https://img.shields.io/badge/TypeScript-5-blue" alt="TypeScript 5" />
 </p>
@@ -166,7 +165,7 @@ Please do **not** report vulnerabilities in public issues. Use the process descr
 
 ## 📄 License
 
-<a href="LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>
+<a href="LICENSE" target="_blank" rel="noopener noreferrer">MITNC-1.0 (MIT + NO CLAUDE)</a>
 
 ## ⚖️ Compliance Note
 
